@@ -2,7 +2,7 @@ name: "pointlurker"
 
 services:
   dataprotection-init:
-    image: alpine:3.24
+    image: alpine:3.25
     container_name: pointlurker-dataprotection-init
     hostname: dataprotection-init
     restart: "no"
