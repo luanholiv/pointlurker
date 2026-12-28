@@ -1,6 +1,6 @@
 services:
   wiremock:
-    image: wiremock/wiremock:3.13.2
+    image: wiremock/wiremock:3.13.3
     hostname: wiremock
     restart: unless-stopped
     command: ["--port", "8080", "--disable-banner", "--local-response-templating"]
@@ -34,7 +34,7 @@ services:
         condition: service_started
 
   mailpit:
-    image: axllent/mailpit:v1.32.0
+    image: axllent/mailpit:v1.35.1
     hostname: mailpit
     restart: unless-stopped
     environment:
